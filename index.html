@@ -42,19 +42,25 @@ body {font-family: Arial;}
   border-top: none;
 }
 
- /* Three image containers (use 25% for four, and 50% for two, etc) */
-.column {
-  float: left;
-  width: 33.33%;
-  padding: 5px;
+/* Two pictures side by side, stacked on phones */
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 800px;
+  margin: 16px 0;
 }
 
-/* Clear floats after image containers */
-.row::after {
-  content: "";
-  clear: both;
-  display: table;
-} 
+.photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (max-width: 500px) {
+  .photos { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
@@ -68,31 +74,57 @@ body {font-family: Arial;}
 
 <div id="CV" class="tabcontent">
 <h3>CV</h3>
+<p><a href="CVs/AGCV.pdf">Download my full CV (PDF)</a></p>
 <p><span><strong>Ameeruddin (Ameer) Ghouse</strong></span></p>
-Mobile: +39 388 694 1424<br />
-Born: 18 October, 1992—Akron, Ohio, United States of America<br />
+<p>Current location: Lyon, France<br />
 Nationality: American</p>
-<p>University Email: <a href="mailto:a.ghouse@studenti.unipi.it">a.ghouse@studenti.unipi.it</a><br />
-Personal Email: <a href="mailto:aghouse1@gmail.com">aghouse1@gmail.com</a><br />
-<span class="smallcaps">Github</span>: <a href="http://github.com/lemiceterieux/">lemiceteriux</a><br />
+<p>Email: <a href="mailto:aghouse1@gmail.com">aghouse1@gmail.com</a><br />
+<span class="smallcaps">Github</span>: <a href="http://github.com/lemiceterieux/">lemiceterieux</a><br />
 <span class="smallcaps">Google Scholar</span>: <a href="https://scholar.google.com/citations?user=LjOo8V0AAAAJ&amp;hl=fr">Ameer Ghouse</a><br />
 </p>
 <h2 class="unnumbered" id="areas-of-specialization">Areas of Specialization</h2>
-<p>Neuroscience; Cognitive Sciences; Perception and rewards circuitry; Dynamical Systems; Complex Systems; Causality; Statistical Physics; Bayesian Analysis, Emergent Phenomenons, Random Systems</p>
-<h2 class="unnumbered" id="education">Education</h2>
-<p><span class="smallcaps">PhD</span> in Information Engineering, Università di Pisa, Pisa Italy<br />
-Key Skills: <em>Computational Modeling, Cognitive Systems, Reward circuitry,
-    Autonomic System, Dynamical Systems, Complex Systems, Biomedical Imaging, Bayesian Statistics, Stochastic Differential Equations, fMRI, EEG, fNIRS, Embedding Theory, Information Theory, System Approximations and Control, Statistical Signal Processing, Numerical Methods</em></p>
+<p>Episodic Memory; Imagination; Cognitive Maps; Planning and Decision-making; Bayesian Modeling; Social Cognition</p>
+<h2 class="unnumbered" id="current-position">Current Position</h2>
+<p>2025&ndash;present: Postdoctoral Fellow, Institut des Sciences Cognitives Marc Jeannerod, CNRS &ndash; Lyon, France<br />
+Key Skills: <em>Memory-Guided Planning, Replay and Imagination, Successor Representation, Exploration&ndash;Exploitation, Resource-Rationality, Bayesian Model Fitting and Comparison, Sequential Bayes Factor Designs, Online Experiments (Prolific, jsPsych)</em></p>
 <ul>
-<li><p><strong>Title: New Neurometrics Based on the Analysis of Brain Dynamics</strong><br />
-Marie Skłodowska Curie Scholarship RHUMBO</p></li>
+<li><p><strong>Title: Possible Maps in Exploration and Goal-Directed Search</strong></p></li>
 </ul>
-<p><span class="smallcaps">MSc</span> in Cognitive Systems and Interactive Media, Universitat Pompeu Fabra, Barcelona Spain<br />
+<h2 class="unnumbered" id="prior-positions">Prior Postdoctoral Positions</h2>
+<p>2023&ndash;2025: Postdoctoral Fellowship, Universitat Jaume I &ndash; Castellón de la Plana, Spain (PI: Raphael Kaplan)<br />
+Key Skills: <em>Computational Models of Episodic Memory and Social Learning, Model-Based and Model-Free RL, Cognitive Maps, fMRI (RSA, MVPA), Experiment Design, Online Experiments (Prolific, Pavlovia)</em></p>
+<ul>
+<li><p><strong>Title: Episodic Memory in the Prosocial World</strong></p>
+<ul>
+<li><p>Episodic memory: social content prioritized in recall, with a computational account of social recall (<em>Learning &amp; Memory</em>)</p></li>
+<li><p>Social networks: separated the contributions of traits and contexts to social network learning (<em>Open Mind</em>)</p></li>
+<li><p>Hippocampal fMRI: flexible representation of abstract boundaries supports memory-guided choice (<em>Nature Communications</em>, co-author)</p></li>
+</ul></li>
+</ul>
+<p>2022&ndash;2023: Postdoctoral Fellowship, Università di Pisa &ndash; Pisa, Italy<br />
+Key Skills: <em>Connectivity, Transcranial Stimulation, Interoception, Computational Neuroscience, Social Neuroscience, Bayesian Analysis</em></p>
+<ul>
+<li><p><strong>Title: Investigation of brain signals for the quantification of psychophysiological states</strong></p></li>
+</ul>
+<h2 class="unnumbered" id="education">Education</h2>
+<p>2019&ndash;2022: <span class="smallcaps">PhD</span> in Information Engineering, Università di Pisa, Pisa Italy<br />
+Key Skills: <em>Bayesian Inference, Gaussian Processes, Dynamical Systems, State-Space Models, fMRI, EEG, fNIRS</em></p>
+<ul>
+<li><p><strong>Title: On Nonlinear Analysis of Brain Dynamics for Revealing Cognitive Processes</strong><br />
+Marie Skłodowska Curie Scholarship RHUMBO</p>
+<ul>
+<li><p>Developed state space methods for extracting dynamic and causal characteristics of brain data and relating it to human behavior</p></li>
+</ul></li>
+</ul>
+<p>2016&ndash;2018: <span class="smallcaps">MSc</span> in Cognitive Systems and Interactive Media, Universitat Pompeu Fabra, Barcelona Spain<br />
 Key Skills: <em>Cognitive Systems, Biomimetics, Virtual Reality, Computational Modeling, Human Behavior Dynamics, Neural Correlates of Cognitive Processes</em></p>
 <ul>
-<li><p><strong>Title: Feature Learning and Prediction Algorithms for Noninvasive Monitoring of Cerebral Autoregulation Parameters</strong></p></li>
+<li><p><strong>Title: Feature Learning and Prediction Algorithms for Noninvasive Monitoring of Cerebral Autoregulation Parameters</strong></p>
+<ul>
+<li><p>Utilized deep learning to analyze pulsatile blood flow and how its morphology maps to intracranial pressure.</p></li>
+</ul></li>
 </ul>
-<p><span class="smallcaps">BSc</span> in Biomedical Engineering, Illinois Institute of Technology, Chicago Illinois USA<br />
+<p>2011&ndash;2015: <span class="smallcaps">BSc</span> in Biomedical Engineering, Illinois Institute of Technology, Chicago Illinois USA<br />
 Key Skills: <em>Quantitative Neural Function, Quantitative Physiology, Biomedical Electronics and Sensors, Numerical Methods, Circuit Analysis, Digital Design, Control System, Neuroimaging</em></p>
 <ul>
 <li><p><strong>Capstone Project – Neonatal Oxygen Metabolism Monitor</strong></p>
@@ -101,30 +133,8 @@ Key Skills: <em>Quantitative Neural Function, Quantitative Physiology, Biomedica
 </ul></li>
 </ul>
 
-<h2 class="unnumbered" id="work-experience">Work Experience</h2>
-<p>PhD Researcher, Università di Pisa – Pisa, Italy<br />
-Key Skills: <em>Computational Modeling, Dynamical Systems, Complex Systems, Biomedical Imaging, Bayesian Statistics, Stochastic Differential Equations, fMRI, EEG, fNIRS, Information Theory, System Approximations and Control, Statistical Signal Processing, Numerical Methods</em></p>
-<ul>
-<li><p>Developing new state space methods for extracting interesting dynamical system characteristics from brain data</p></li>
-<li><p>Causal inference with Gaussian Process Priors on reconstructed state spaces – implemented in PyTorch</p></li>
-<ul>
-<li><p>Variational approximation of posterior distributions</p></li>
-<ul><li><p>Expressive recognition models</p></li></ul>
-<li><p>Complementary information theoretic derivations of theory</p></li>
-</ul>
-<li><p>Multivoxel pattern analysis of fMRI data in decision making tasks – Bash scripting, NiLearn</p></li>
-<ul>
-<li><p>Nutritional health claims and anticipatory reward processing neural codes</p></li>
-</ul>
-<li><p>Autonomous system regulation analysis in mental stress tasks with multimodal systems</p></li>
-<li><p>Dissemination and discussion of results</p>
-<ul>
-<li><p>Wrote academic (first author) journal articles and conference papers</p></li>
-<li><p>Project and group meetings</p></li>
-</ul></li>
-<li><p>Supervisory board representative in European project committee.</p></li>
-</ul>
-<p>Research Engineer, Institut de Ciencies Fotoniques– Barcelona, Spain<br />
+<h2 class="unnumbered" id="work-experience">Past Work Experience</h2>
+<p>2016&ndash;2019: Research Engineer, Institut de Ciencies Fotoniques &ndash; Barcelona, Spain<br />
 Key Skills: <em>Biophotonics, Machine Learning, Image Processing, Control Systems, Software Engineering, Embedded Systems Engineering, Neurovascular Modeling, Mixed Effect Modeling, Start-ups, Project Supervision, Patent writing</em></p>
 <ul>
 <li><p>Research in noninvasive medical imaging and sensing modalities (diffuse correlation spectroscopy).</p></li>
@@ -146,32 +156,6 @@ Key Skills: <em>Biophotonics, Machine Learning, Image Processing, Control System
 <li><p>Laser and Ultrasound Co-Analyzer for Thyroid Cancer: http://www.luca-project.eu/</p></li>
 </ul></li>
 </ul>
-<h2 class="unnumbered" id="publications-talks">Publications &amp; Talks</h2>
-<h3 class="unnumbered" id="journal-articles">Journal Articles</h3>
-<p><a
-href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.104.064208">Ghouse
-A et al (2021). Inferring directionality of coupled dynamical systems using
-gaussian process priors: Application on neurovascular systems. Physical Review
-E, 104(6).</a><br />
-<a href="https://www.mdpi.com/1099-4300/22/7/761">Ghouse A et al (2020), “fNIRS Complexity Analysis for the Assessment
-of Motor Imagery and Mental Arithmetic Tasks", <em>Entropy</em> 22, 7: 761.</a><br />
-<a href="https://www.liebertpub.com/doi/10.1089/neu.2019.6965?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed">Fischer J, Ghouse A et al (shared first author) (2020) ,
-    “Non-invasive estimation of intracranial pressure by diffuse optics: a
-    proof-of-concept study", <em>Journal of Neurotrama</em> 37, 23</a><br />
-</p>
-<h3 class="unnumbered" id="conference-abstracts">Conference Abstracts</h3>
-<p>
-Ghouse A, Valenza G, A Multivariate Pattern Analysis Study of Entropy Biomarkers for Cognitive Stress in Fast and Slow-Wave functional Near Infrared Spectroscopy, In: 44th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society, July 2022, July, Glasgow, Scotland<br />
-Ghouse A, Rramani Q, Weber B, Valenza G, Schultz J, Surface-based MVPA reveals cortical representations of nutrition claims during tasting , In: Organization of Human Brain Mapping 2022, July, Edinburgh, Scotland<br />
-Ghouse A, Nardelli M, Catrambone V, Valenza G, Complexity Analysis on Functional-Near Infrared Spectroscopy Time Series: a Preliminary Study on Mental Arithmetic, In: 42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society, July<br />
-Fischer JB, Ghouse A, et al, Machine learning for the derivation of an intracranial pressureindex using the waveform of the cerebral blood flow measured non-invasively using fast diffuse correlation spectroscopy. In: European Conferences On Biomedical Optics, 23-27 June, Munich Germany.<br />
-Fischer JB, Ghouse A et al, Derivation of an Intracranial Pressure Index By Waveform Analysis of Cerebral Blood Flow Measured Non-Invasively Using Fast Diffuse Correlation Spectroscopy. In: Brain 4-7 July, Yokohama Japan<br />
-Fischer JB, Giacalone G, Fernandez Cuenca D, Ghouse A, Baker W, Durduran T, Weigel UM, Effects of head-of-bed position on the critical closing pressureand the pulsatility of blood flow measured by fast diffuse correlation spectroscopy. In: European Conferences On Biomedical Optics, 23-27 June, Munich Germany.<br />
-Fernandez Cuenca D, Fischer JB, Cortese L, Ghouse A, Lo Presti G, Pagliazzi M, Jose Torra F, Weigel UM, Durduran T, A Multi-Tau, Fast, Stackable Correlator For Multichannel Diffuse Correlation Spectroscopy. In: European Conferences on Biomedical Optics, 23-27 June, Munich Germany<br />
-</p>
-<h3 class="unnumbered" id="submitted-patent-applications">Submitted Patent
-Applications</h3>
-<p>Durduran T, Fischer J, Ghouse A, Weigel U, System and computer-implemented method for detecting and categorizing pathologies through an analysis of pulsatile blood flow, US Patent Application</p>
 <h2 class="unnumbered" id="hobbies">Hobbies</h2>
 <ul>
 <li><p>Coding GPU Shaders</p></li>
@@ -179,136 +163,87 @@ Applications</h3>
 <li><p>Poetry and Literature (reading and writing)</p></li>
 <li><p>Cooking</p></li>
 </ul>
+<h2 class="unnumbered" id="programming-languages">Programming Languages</h2>
+<p>Python, MATLAB, Java, C++, C, Julia, Javascript</p>
 <h2 class="unnumbered" id="languages-spoken">Languages Spoken</h2>
-<p>English (Native), Italian (Proficient), Spanish (Proficient), French (Intermediate), Urdu (Intermediate)</p>
+<p>English (Native), Italian (Proficient), Spanish (Proficient), French (Advanced), Urdu (Basic)</p>
 <div class="center">
-<p>Last updated:     </p>
+<p>Last updated: December 2026</p>
 </div>
 </div>
 
 <div id="Work" class="tabcontent">
-<h3>Work</h3>
-<p>
-    This will be mostly giving a short summary of some of my publications and
-    some conference papers I'm writing. I have a lot of other work in the
-    pipeline to be published soon. This will update as they get published.
-</p>
+<h3>Publications</h3>
+<h4>2026</h4>
 <ul>
-    <li> <p>
-    My latest publication <a
-    href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.104.064208">(Ghouse
-            et al 2021, Physical Review E)</a> is about using
-    Gaussian processes to infer directionality of coupled physical systems using
-    the principles of convergent cross-mapping (CCM--Sugihara et al 2012, Science). The
-    main idea, as illustrated in (Sugihara et al 2012, Science) is that delay-coordinate
-    maps on a single variable time series are diffeomorphic (gradient preserving) to the original
-    system. This should imply that if we reconstruct phase spaces using
-    delay-coordinates from two different time series, we should see information
-    of putative (causal) variables retrievable in the phase space reconstructed
-    from the caused variable. On the other hand, all information of the caused
-    variable may not be able to be retrieved from a phase space reconstructed
-    from a time series reconstructed from the putative variable.</p>
-    <p>
-    My contribution is to place a probability distribution on each point in the
-    phase space. Doing that, we can construct likelihood ratio tests, similar to
-    what you may see in a discriminant analysis test, to infer the most likely
-    direction of coupling between these two a priori assumed coupled variables
-    we observe through some measured time series. More concretely, we assume the
-    phase space reconstructed from a time series is a realization of a Gaussian
-    process with an a priori mean and covariance function. Determining point
-    estimates of parameters of the a prior functions from a maximum marginal
-    likelihood optimization, we can then determine the a posteriori likelihood
-    of a phase space reconstructed from a variable  we're testing to
-    see is causing the variable that optimized the gaussian process mean and
-    covariance functions.
-    </p>
-    <li>
-    <p> My conference submission to the Organization of Human Brain
-    mapping concerns using multivoxel pattern analysis on cortical surface
-    reconstructions to decode neural representations of tasting when there is a
-    nutrition claim. Food claims in general have a large literature of research,
-    most famously the Coke vs. Pepsi paper (McClure et al 2004, Neuron), where
-    it was found that preferences can be decoded particularly in the
-    ventromedial prefrontal cortex. Furthermore, the neural food valuation is
-    modified by nutrition claims, i.e. what is told to the consumer about the
-    food (Enax and Weber 2017, JAFIO).
-    </p>
-    <p>
-    My main curiosity, personally, is how the active sensory experience is
-    modulated by the fact that there's a nutrition claim. To be honest, the
-    fact that the general sensory experience can be impacted by the stories we tell
-    ourselves, or the stories we hear is curious. Particularly, it's
-    fascinating to think that there's an intrinsic coupling between what our expectations
-    of a sensation may be and the sensation itself. It kind of gives some
-    credence to the mind over matter mantra. Though, of course I'd not claim
-    that at an absolute.
-    </p>
-    <p>
-    Another thing that was fun was learning about very advanced methodology used
-    in functional magnetic resonance imaging (fMRI) analysis. For example, the
-    decoding analysis pipeline, constructing classifiers and exploring the size
-    of radii and their effect at uncovering neural representations, i.e. the
-    spatial scale of local neural codes, was a fun foray of
-    research. Furthermore, understanding the process of cortical surface
-    reconstruction was pretty fun too. How different matters were
-    segmented and mapped to an inflated surface, and how to standardize results
-    over varying anatomical surfaces, was cool.
-    </p>
-    <li>
-    <p>
-    My first "first author" publication
-    <a href="https://www.liebertpub.com/doi/10.1089/neu.2019.6965?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed">(Fischer, Ghouse et al 2020, Journal of Neurotrauma)</a>
-    was effectively my master's thesis work
-    to develop a machine learning model that uses the methodology we used in our
-    laboratory back in Barcelona--i.e. diffuse correlation spectroscopy
-    (DCS)--to predict intracranial pressure. The skull can be seen as an
-    incompressible box that can only be consumed by brain matter, blood, and
-    cerebral spinal fluid. Brain is a constant, and as intracranial pressure
-    changes, that means either one of blood of cerebral spinal fluid increased
-    (Monroe-Kelly doctrine). This is especially important to monitor during a
-    brain injury, or for hydrocephalus, where swelling may occur due to an
-    increase of cerebral spinal fluid for example. This could impair perfusion
-    of blood oxygen to tissue, given by the important formula CPP = MAP- ICP,
-    where the perfusion pressure (CPP) would decrease as intracranial pressure
-    (ICP) increases and mean arterial pressure (MAP) stays the same. My solution
-    was effectively to make a recurrent neural network that takes standardized
-    blood flow time series observed by DCS in the frontal regions of the head
-    to analyze the time dynamics of the signals in order to see if it can be
-    mapped to invasive intracranial pressures. Though the original goal was to
-    classify severity levels of ICP (low, medium, high), we found that we were able to
-    determine absolute pressure, which was fascinating. Even if absolute
-    pressure were unreliable, at least being able to determine dynamical features like
-    intracranial pressure waves can provide the neurotrauma doctors important
-    information on the health of the patient!
-    </p>
-    <li>
-    <p>My first paper I published in my PhD <a
-    href="https://www.mdpi.com/1099-4300/22/7/761">(Ghouse et al 2020,
-            Entropy)</a> was an
-    analysis of various entropy analyses in reconstructed phase spaces to see if
-    it added any additional information in nonparametric
-    statistical rank analysis for uncovering neural correlates from functional
-    near infrared spectroscopy. To be honest, it was a
-    very introductory work to get me up to speed with the foundations of my PhD
-    work.</p>
-    <p> I'm working on an interesting followup work to this to be published as a
-    conference paper,
-    where we uncovered that slow wave functional near infrared spectroscopy,
-    i.e. the oscillations presented in low frequency bands corresponding to the
-    traditional hemodynamic response, and oscillations in high frequency bands
-    corresponding to cardiac pulsatility in the fNIRS uncovers different regions
-    of significant neural codes represented in searchlights during cognitive
-    stress in mental arithmetic tasks, as seen when doing
-    Representational Similarity Analysis (RSA) and decoding analysis.
-    Particularly, neural representations for decoding mental arithmetic tasks 
-    in the posterior parietal cortex, in a region hypothesized to be the angular
-    cortex, are revealed only in high frequency cardiac signals while frontal
-    lobe cortical neural representations of mental arithmetic are present in
-    slow frequency hemodynamic responses. This may have to do with the default
-    mode network and its complex interactions with the sympathovagal balance. We
-    hope to further explore this in future research perhaps with stimulations of
-    the vagus nerve.</p>
-
+<li><p><a href="https://doi.org/10.1101/lm.054180.125">The influence of social content on episodic memory retrieval</a><br />
+<strong>Ghouse A</strong>, Kaplan R. <em>Learning &amp; Memory</em>, 33(2-3), a054180.</p></li>
+</ul>
+<h4>2025</h4>
+<ul>
+<li><p><a href="https://doi.org/10.1038/s41467-025-57644-6">Flexible hippocampal representation of abstract boundaries supports memory-guided choice</a><br />
+Esposito M, Abdul LS, <strong>Ghouse A</strong>, Rodríguez Aramendía M, Kaplan R. <em>Nature Communications</em>, 16(1), 2377.</p></li>
+<li><p><a href="https://doi.org/10.1162/opmi.a.31">The Relative Contributions of Traits and Contexts on Social Network Learning</a><br />
+<strong>Ghouse A</strong>, Kaplan R. <em>Open Mind</em>, 9, 1506-1527.</p></li>
+</ul>
+<h4>2024</h4>
+<ul>
+<li><p><a href="https://doi.org/10.1109/tnsre.2024.3401577">Uncovering hemispheric asymmetry and directed oscillatory brain-heart interplay in anxiety processing: an fMRI study</a><br />
+<strong>Ghouse A</strong>, Pfurtscheller G, Schwarz G, Valenza G. <em>IEEE Transactions on Neural Systems and Rehabilitation Engineering</em>, 32, 1984-1993.</p></li>
+</ul>
+<h4>2023</h4>
+<ul>
+<li><p><a href="https://doi.org/10.1016/j.brainresbull.2023.110759">Nonlinear neural patterns are revealed in high frequency functional near infrared spectroscopy analysis</a><br />
+<strong>Ghouse A</strong>, Candia-Rivera D, Valenza G. <em>Brain Research Bulletin</em>, 203, 110759.</p></li>
+</ul>
+<h4>2021</h4>
+<ul>
+<li><p><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.104.064208">Inferring directionality of coupled dynamical systems using Gaussian process priors: Application on neurovascular systems</a><br />
+<strong>Ghouse A</strong>, Faes L, Valenza G. <em>Physical Review E</em>, 104(6), 064208.</p></li>
+</ul>
+<h4>2020</h4>
+<ul>
+<li><p><a href="https://www.mdpi.com/1099-4300/22/7/761">fNIRS Complexity Analysis for the Assessment of Motor Imagery and Mental Arithmetic Tasks</a><br />
+<strong>Ghouse A</strong>, Nardelli M, Valenza G. <em>Entropy</em>, 22(7), 761.</p></li>
+<li><p><a href="https://www.liebertpub.com/doi/10.1089/neu.2019.6965">Non-invasive estimation of intracranial pressure by diffuse optics: a proof-of-concept study</a><br />
+Fischer J, <strong>Ghouse A</strong> et al (shared first author). <em>Journal of Neurotrauma</em>, 37, 23.</p></li>
+</ul>
+<h3 id="conference-abstracts">Conference Abstracts</h3>
+<h4>2025</h4>
+<ul>
+<li><p><strong>Ghouse A</strong>, Dreher J, How Information-Seeking in Social Networks Shapes Cognitive Maps and Memory. In: 12th Symposium on Biology of Decision Making, June, Lyon, France</p></li>
+</ul>
+<h4>2024</h4>
+<ul>
+<li><p><strong>Ghouse A</strong>, Kaplan R, The Prioritization of Social Content in Episodic Memory. In: 7th annual conference on Cognitive Computational Neuroscience, August, Boston, USA</p></li>
+<li><p>Esposito M, Abdul L, <strong>Ghouse A</strong>, Rodriguez M, Kaplan R, Flexible hippocampal representation of abstract boundaries supports memory-guided choice. In: 7th annual conference on Cognitive Computational Neuroscience, August, Boston, USA</p></li>
+<li><p><strong>Ghouse A</strong>, Kaplan R, A computational account of social recall in episodic memory. In: 5th International Convention on Mathematics of Neuroscience and AI, 28-31 May, Rome, Italy</p></li>
+<li><p><strong>Ghouse A</strong>, Kaplan R, A computational account of social recall in episodic memory. In: Virtual MathPsych/ICCM 2024, 17-21 July</p></li>
+</ul>
+<h4>2022</h4>
+<ul>
+<li><p><strong>Ghouse A</strong>, Valenza G, Inferring Parsimonious Coupling Statistics in Nonlinear Dynamics with Variational Gaussian Processes. In: 11th International Conference on Complex Networks and their Applications (<a href="https://arxiv.org/abs/2203.03868">arXiv:2203.03868</a>)</p></li>
+<li><p><strong>Ghouse A</strong>, Candia-Rivera D, Valenza G, A Multivariate Pattern Analysis Study of Entropy Biomarkers for Cognitive Stress in Fast and Slow-Wave functional Near Infrared Spectroscopy. In: 44th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society, July, Glasgow, Scotland</p></li>
+<li><p><strong>Ghouse A</strong>, Rramani Q, Weber B, Valenza G, Schultz J, Surface-based MVPA reveals cortical representations of nutrition claims during tasting. In: Organization of Human Brain Mapping 2022, July, Edinburgh, Scotland</p></li>
+</ul>
+<h4>2020</h4>
+<ul>
+<li><p><strong>Ghouse A</strong>, Nardelli M, Catrambone V, Valenza G, Complexity Analysis on Functional-Near Infrared Spectroscopy Time Series: a Preliminary Study on Mental Arithmetic. In: 42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society, July</p></li>
+</ul>
+<h4>2019</h4>
+<ul>
+<li><p>Fischer JB, <strong>Ghouse A</strong> et al, Machine learning for the derivation of an intracranial pressure index using the waveform of the cerebral blood flow measured non-invasively using fast diffuse correlation spectroscopy. In: European Conferences On Biomedical Optics, 23-27 June, Munich, Germany</p></li>
+<li><p>Fischer JB, <strong>Ghouse A</strong> et al, Derivation of an Intracranial Pressure Index By Waveform Analysis of Cerebral Blood Flow Measured Non-Invasively Using Fast Diffuse Correlation Spectroscopy. In: Brain, 4-7 July, Yokohama, Japan</p></li>
+</ul>
+<h4>2018</h4>
+<ul>
+<li><p>Fischer JB, Giacalone G, Fernandez Cuenca D, <strong>Ghouse A</strong>, Baker W, Durduran T, Weigel UM, Effects of head-of-bed position on the critical closing pressure and the pulsatility of blood flow measured by fast diffuse correlation spectroscopy. In: European Conferences On Biomedical Optics, 23-27 June, Munich, Germany</p></li>
+<li><p>Fernandez Cuenca D, Fischer JB, Cortese L, <strong>Ghouse A</strong>, Lo Presti G, Pagliazzi M, Jose Torra F, Weigel UM, Durduran T, A Multi-Tau, Fast, Stackable Correlator For Multichannel Diffuse Correlation Spectroscopy. In: European Conferences on Biomedical Optics, 23-27 June, Munich, Germany</p></li>
+</ul>
+<h3 id="patents">Submitted Patent Applications</h3>
+<h4>2019</h4>
+<ul>
+<li><p>Durduran T, Fischer J, <strong>Ghouse A</strong>, Weigel U, System and computer-implemented method for detecting and categorizing pathologies through an analysis of pulsatile blood flow, US Patent Application</p></li>
 </ul>
 </div>
 
@@ -322,42 +257,42 @@ Applications</h3>
   I am implicit. And when I make myself explicit I lose the humid intimacy." </i>--
   Clarice Lispector, Agua Viva</p>
 
-  <p>I'm currently a postdoc at the University Jaume I, in the <a
-  href="https://www.decisionandmemory.org/">decision and
-  memory lab</a>. One of my main passions and goals in this position is to uncover
+  <p>I'm currently a postdoc at the Institut des Sciences Cognitives Marc
+  Jeannerod (CNRS) in Lyon, France, where I study how people use memory and
+  imagination to navigate the world, whether social or non-social.
+  How do we choose who we interact with? When two paths might lead to the same
+  goals, how does our memory facilitate our choices?</p>
+  <p>Before that, I was a postdoc at the University Jaume I, in the decision and
+  memory lab. One of my main passions and goals in that position was to uncover
   the behavioral mechanisms by which we learn social structures. This comprises
   how we consolidate episodic memory, with its many various content--whether
   it's an emotive experience with somebody or otherwise--to better understand the complexity of people and
   cultures. What kinds of memories make us more or less prosocial? Why do our
-  social group choice sometimes contradict what we may personally value?
-  <p>Previously, 
-  I was a PhD at the University of Pisa, where I achieved a diploma in information engineering. 
-  In a broad sense, I enjoy learning about psychological and neural mechanisms, representations of cognitive states in
-  the brain, emergent phenomenon that come from dynamic and complex systems,
-  and maths and physics in general. I think that emerged from my various experiences
-  when I moved to Europe in my early 20s, where I was working in a medical
-  physics and imaging lab as a research engineer while being next door to a
-  theoretical physics group admiring their
-  work style, while simultaneously engaging in a master's program in cognitive
-  sciences </p>
-  <p>I truly believe greater knowledge of abstract neural mechanics, dynamics, large
-  scale interactions, embodied conscious experience, perceptions and cognition, etc, can be a powerful frontier to
-  cross both for our general understanding of our own conscious experience, and
-  for studying many complex psychological phenomena, aiding in addressing
-  psychological impairments or overcoming societal issues</p>
+  social group choice sometimes contradict what we may personally value?</p>
+  <p>Previously, I was a PhD student in information engineering at the University
+  of Pisa. I've always enjoyed learning about the mind and the brain, how complex
+  things emerge from simple ones, and maths and physics in general. I think that
+  came from my various experiences when I moved to Europe in my early 20s. I was
+  working as a research engineer in a medical physics and imaging lab in
+  Barcelona, next door to a theoretical physics group whose work style I admired,
+  all while doing a master's in cognitive sciences.</p>
+  <p>My experiences span a broad range, where I started from studying abstract
+  neural mechanics and large scale dynamics to specializing in episodic memory
+  and decision making later on. Our experiences in our lives guide us, and these
+  experiences imprint themselves across various levels of consciousness. Whether
+  we use them to test our curiosities in breaching new frontiers in the arts, or
+  welcoming new people into our lives across colors and contexts, we're adapting
+  our lived experiences to the task, and my job is to resolve how exactly we do
+  this.</p>
 
   <p>When I'm not doing that, you can find me writing poetry, playing my guitar or
   learning a new instrument, learning and creating audiovisual arts, or reading
   books.
   </p> 
-<!--  <div class="row">
-  <div class="column">-->
-  <img class="img-responsive" height=260px alt="" src="ProfPic.png"/>
-<!--  </div>
- <div class="column">-->
-  <img class="img-responsive" height=260px alt="" src="ProfPic2.png"/>
-<!--  </div>
-  </div>-->
+  <div class="photos">
+    <img alt="Portrait of Ameer blended with shader code and glitch colors" src="ProfPic.png"/>
+    <img alt="Abstract shader artwork in green, blue and pink" src="ProfPic2.png"/>
+  </div>
 
 </div>
 
