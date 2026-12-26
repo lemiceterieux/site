@@ -42,29 +42,38 @@ body {font-family: Arial;}
   border-top: none;
 }
 
-/* Two pictures side by side, stacked on phones */
-.photos {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  max-width: 800px;
-  margin: 16px 0;
+/* Name on the left, portrait on the right */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
 }
 
-.photos img {
+.site-header h2 { margin: 0; }
+
+/* Small square showing just the face from the wider picture */
+.portrait {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.portrait img {
   display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-@media (max-width: 500px) {
-  .photos { grid-template-columns: 1fr; }
+  width: 180px;
+  margin: -22px 0 0 -58px;
 }
 </style>
 </head>
 <body>
-<h2>Ameer Ghouse</h2>
+<div class="site-header">
+  <h2>Ameer Ghouse</h2>
+  <div class="portrait"><img alt="Portrait of Ameer blended with shader code and glitch colors" src="ProfPic.png"/></div>
+</div>
 <div class="tab">
   <button class="tablinks" onclick="openTab(event, 'Work')">Work</button>
   <button class="tablinks" onclick="openTab(event, 'Fun')">Fun</button>
@@ -303,10 +312,6 @@ Durduran T, Fischer J, <strong>Ghouse A</strong>, Weigel U. <em>US Patent Applic
   learning a new instrument, learning and creating audiovisual arts, or reading
   books.
   </p> 
-  <div class="photos">
-    <img alt="Portrait of Ameer blended with shader code and glitch colors" src="ProfPic.png"/>
-    <img alt="Abstract shader artwork in green, blue and pink" src="ProfPic2.png"/>
-  </div>
 
 </div>
 
